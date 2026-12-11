@@ -1,7 +1,19 @@
-// Task 4.5: summing odd integers with a for loop
-
 import kotlin.system.exitProcess
 
 fun main(args: Array<String>) {
-    // Add your code here
+    if (args.size != 1) {
+        println("Please provide one integer limit.")
+        exitProcess(1)
+    }
+
+    val limit = args[0].toInt()
+    var sum = 0L
+
+    for (number in 1..limit) {
+        if (number % 2 != 0) {
+            sum += number
+        }
+    }
+
+    println("Sum of odd numbers: $sum")
 }

@@ -1,1 +1,6 @@
-// Task 5.1.2: rollDie() function
+import kotlin.random.Random
+
+fun rollDie(sides: Int): Int {
+    require(sides >= 1) { "A die must have at least one side." }
+    return Random.nextInt(1, sides + 1)
+}
