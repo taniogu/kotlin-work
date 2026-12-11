@@ -16,5 +16,19 @@ class MedianTest : FreeSpec({
         }
     }
 
-    // Write four more tests here
+        "Median of one value" {
+        median(listOf(7.0f)) shouldBe (7.0f plusOrMinus tolerance)
+    }
+
+    "Median of two values" {
+        median(listOf(2.0f, 8.0f)) shouldBe (5.0f plusOrMinus tolerance)
+    }
+
+    "Median of three values" {
+        median(listOf(9.0f, 1.0f, 5.0f)) shouldBe (5.0f plusOrMinus tolerance)
+    }
+
+    "Median of four values" {
+        median(listOf(10.0f, 2.0f, 8.0f, 4.0f)) shouldBe (6.0f plusOrMinus tolerance)
+    }
 })
